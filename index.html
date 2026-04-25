@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Quiz Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main class="quiz-container">
+    <div id="quiz-screen" class="screen active">
+        <header class="quiz-header">
+            <div class="stats">
+                <span id="question-counter">Question 1 / 10</span>
+                <span id="score-display">Score: 0</span>
+                <span id="timer-display" class="timer">30s</span>
+            </div>
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+        </header>
+
+        <section class="question-section">
+            <span id="category-badge" class="badge">Category</span>
+            <h2 id="question-text">Loading question...</h2>
+            <div id="dynamic-input-container" class="options-grid">
+                </div>
+            <button id="hint-btn" class="text-btn">Need a hint?</button>
+            <p id="hint-text" class="hint hidden"></p>
+        </section>
+
+        <footer class="quiz-footer">
+            <div class="action-group">
+                <button id="prev-btn" class="btn secondary hidden">Previous</button>
+                <button id="submit-btn" class="btn primary" disabled>Submit Answer</button>
+                <button id="next-btn" class="btn primary hidden">Next Question</button>
+            </div>
+        </footer>
+    </div>
+
+    <div id="results-screen" class="screen hidden">
+        <h2>Quiz Complete!</h2>
+        <div class="results-summary">
+            <div class="stat-box">
+                <h3>Final Score</h3>
+                <p id="final-score">0</p>
+            </div>
+        </div>
+        
+        <div class="leaderboard-section">
+            <h3>Top Scores</h3>
+            <ul id="leaderboard-list"></ul>
+        </div>
+
+        <div class="results-actions">
+            <button id="restart-btn" class="btn primary">Try Again</button>
+            <button id="review-btn" class="btn secondary">Review Answers</button>
+        </div>
+    </div>
+
+    <div id="review-screen" class="screen hidden">
+        <h2>Detailed Review</h2>
+        <div id="review-list"></div>
+        <button id="back-to-results-btn" class="btn primary" style="margin-top: 1.5rem;">Back to Results</button>
+    </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
